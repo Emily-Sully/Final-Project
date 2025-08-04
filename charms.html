@@ -1,0 +1,118 @@
+<!--
+    Name: Emily Sullivan
+    Date: August 4, 2025
+    File: charms.html
+    Description: Charm gallery and form page
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device=width, initial-scale=1.0">
+        <title>How to Make a Gold Charm Necklace!</title>
+        <link rel="stylesheet" href="styles.css">
+        <style>
+            /* Form-specific styles */
+            form {
+                background-color: #fff3f6;
+                padding: 15px;
+                border-radius: 10px;
+                color: #333;
+            }
+            label {
+                display: block;
+                margin-top: 10px;
+                font-weight: bold;
+            }
+            input, textarea, select {
+                width: 100%;
+                padding: 5px;
+                margin-top: 5px;
+            }
+            input[type="submit"], input[type="reset"] {
+                width: auto;
+                margin-right: 10px;
+                background-color: #f4c2c2;
+                border: none;
+                padding: 5px 15px;
+                border-radius: 5px;
+                cursor: pointer;
+            }
+        </style>
+    </head>
+    <body>
+        <div id="wrapper">
+            <header>
+                <h1>How to Make a Gold Charm Necklace!</h1>
+                <nav>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="charms.html">Charms</a></li>
+                    </ul>
+                </nav>
+            </header>
+
+            <main>
+                <section>
+                    <h2>Charm Gallery</h2>
+                    <div class="grid">
+                        <figure>
+                            <img src="images/heart charm copy.jpg" alt="Heart Charm">
+                            <figcaption><a href="https://etsy.com" target="_blank">Buy on Etsy</a></figcaption>
+                        </figure>
+                        <figure>
+                            <img src="images/star charm.jpg" alt="Star Charm">
+                            <figcaption><a href="https://amazon.com" target="_blank">Buy on Amazon</a></figcaption>
+                        </figure>
+                        <figure>
+                            <img src="images/moon charm.jpg" alt="Moon Charm">
+                            <figcaption><a href="https://michaels.com" target="_blank">Buy on Michaels</a></figcaption>
+                        </figure>
+                        <figure>
+                            <img src="images/flower charm.jpg" alt="Flower Charm">
+                            <figcaption><a href="https://firemountaingems.com" target="_blank">Buy on Fire Mountain Gems</a></figcaption>
+                        </figure>
+                    </div>
+                </section>
+
+                <section>
+                    <h2>Tell Us About Your Charm Style!</h2>
+                    <form method="post" action="https://webdevbasics.net/scripts/demo.php">
+                        <label for="name">Name:</label>
+                        <input type="text" name="name" id="name" required>
+
+                        <label for="fav">Favorite Charm Shape:</label>
+                        <select name="fav" id="fav">
+                            <option value="heart">Heart</option>
+                            <option value="star">Star</option>
+                            <option value="flower">Flower</option>
+                        </select>
+
+                        <label for="date">When do you plan to make one?</label>
+                        <input type="date" id="date" name="date">
+
+                        <label>Which metals do you like?</label>
+                        <input type="checkbox" name="metal" value="gold"> Gold
+                        <input type="checkbox" name="metal" value="silver"> silver
+                        <input type="checkbox" name="metal" value="rose"> Rose Gold
+
+                        <label>Would you like a tutorial?</label>
+                        <input type="radio" name="tutorial" value="yes"> yes
+                        <input type="radio" name="tutorial" value="no"> no 
+
+                        <label for="message">Anything else to share?</label>
+                        <textarea name="message" id="message" rows="4"></textarea>
+
+                        <input type="submit" value="Submit">
+                        <input type="reset" value="Reset">
+                    </form>
+                </section>
+            </main>
+
+            <footer>
+                <p>&copy; 2025 Emily Sullivan | <a href="index.html">Back to Home</a> | <a href="emilysully7@gmail.com">Email</a></p>
+            </footer>
+        </div>
+    </body>
+</html>

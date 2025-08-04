@@ -1,0 +1,76 @@
+/*
+    Author: Emily Sullivan
+    Date: August 4, 2025
+    Descripition: External styles for gold charm necklace project
+*/
+
+/* Pastel & fun fonts */
+body {
+    font-family: 'Comic Sans Ms', cursive, sans-serif;
+    background-color: #ffeef2;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+#wrapper {
+    width: 90%;
+    max-width: 1000px;
+    margin: 0 auto;
+    background: #fff8fb;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+header {
+    text-align: center;
+    background-color: #fcd5ce;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #884d5a;
+    font-weight: bold;
+}
+
+h1, h2 {
+    font-family: 'Trebuchet MS', sans-serif;
+}
+
+.hero {
+    width: 100%;
+    max-width: 500px;
+    display: block;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+    padding: 10px 0;
+}
+
+figure img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/*Mobile Styles */
+@media (max-width: 600px) {
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+}
